@@ -6,6 +6,12 @@ https://app.pluralsight.com/library/courses/html-fundamentals/table-of-contents
 
 ## HTML Fundamentals Introduction
 
+> And what the base element allows you to do is provide a base address for all relative links or relative URIs within the page.
+
+```html
+<base href="http://www.pluralsight.com/" />
+```
+
 http://validator.w3.org/
 
 ## HTML Text
@@ -63,7 +69,7 @@ Deprecated in HTML4, but reintroduced in HTML5.
 ## HTML Links
 
 Relative links with one dot
-> the dot in the path as you probably know indicates that we want to start in the current directly.
+> the dot in the path indicates that we want to start in the current directory
 
 ```html
 <a href=".\content\text.html">Text elements</a>
@@ -97,3 +103,5 @@ Head base element
 ```
 
 ## HTML Images and Objects
+
+> We are, however, going to have some issues with images that we want to be aware of in terms of image sizes, both in terms of the visual size or the layout on the page, as well as the size of the file.
