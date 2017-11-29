@@ -1,6 +1,5 @@
-Released 18 May 2012.
+HTML markup is the heart of any web application and this course will teach you the fundamentals of HTML regardless of the tool you use to author it. You will learn how to properly define your HTML markup and follow the standards, how to create lists, tables, and images, and all about text elements. Along the way you will also be show what NOT to do in your HTML. _(Released 18 May 2012)_
 
-HTML markup is the heart of any web application and this course will teach you the fundamentals of HTML.
 https://app.pluralsight.com/library/courses/html-fundamentals/table-of-contents
 
 ***
