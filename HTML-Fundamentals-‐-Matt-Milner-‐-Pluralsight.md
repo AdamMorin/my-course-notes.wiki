@@ -4,7 +4,6 @@ https://app.pluralsight.com/library/courses/html-fundamentals/table-of-contents
 
 ***
 
-
 ## HTML Fundamentals Introduction
 
 http://validator.w3.org/
@@ -60,3 +59,41 @@ Deprecated in HTML4, but reintroduced in HTML5.
   <li>Ordered lists</li>
 </ol>
 ```
+
+## HTML Links
+
+Relative links with one dot
+> the dot in the path as you probably know indicates that we want to start in the current directly.
+
+```html
+<a href=".\content\text.html">Text elements</a>
+```
+
+Head base element
+
+> If you specify the base element any relative paths are going to be relative to that base URI.
+
+## HTML Tables
+
+```html
+<table>
+  <caption></caption>
+  <thead>
+    <tr>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td></td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <td></td>
+    </tr>
+  </tfoot>
+</table>
+```
+
+## HTML Images and Objects
