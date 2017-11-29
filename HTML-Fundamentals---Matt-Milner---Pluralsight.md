@@ -1,3 +1,25 @@
+## HTML Fundamentals Introduction
+
+http://validator.w3.org/
+
+## HTML Text
+
+```html
+    <pre>
+    This is a haiku
+A boring haiku for you
+    This is a haiku
+    </pre>
+
+<hr />
+
+<abbr title="Internet Explorer">IE</abbr>
+
+<blockquote cite="http://www.w3.org">
+  The World Wide Web
+</blockquote>
+```
+
 ## HTML Lists
 
 * Unordered lists
