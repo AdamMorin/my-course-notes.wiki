@@ -1,3 +1,12 @@
+# HTML Fundamentals
+By Matt Milner. Released 18 May 2012.
+
+HTML markup is the heart of any web application and this course will teach you the fundamentals of HTML.
+https://app.pluralsight.com/library/courses/html-fundamentals/table-of-contents
+
+***
+
+
 ## HTML Fundamentals Introduction
 
 http://validator.w3.org/
